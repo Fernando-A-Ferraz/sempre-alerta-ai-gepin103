@@ -4,8 +4,8 @@
 
 ## 🔗 Links do Projeto
 * **Acesse o NotebookLM:** [Sempre Alerta AI - Gepin 103º (Link Público)](https://notebooklm.google.com/notebook/ddcf01c9-8e0e-4b1c-b232-2c3024a15b81)
-* **Audio Overview (Podcast IA):** *Um podcast interativo gerado pela IA resumindo nossos manuais está disponível diretamente dentro do painel do NotebookLM acima (na seção "Studio").*
-
+** *Um podcast interativo gerado pela IA resumindo nossos manuais está disponível diretamente dentro do painel do NotebookLM.*
+* **Audio Overview (Podcast IA):** [Ouça o Podcast Gerado pela IA (Google Drive)](https://drive.google.com/file/d/1j17G-bPUkxPJwqIgPCp83Ns_fwgs5NX2/view?usp=sharing)
 ---
 
 ## 🎯 Contexto e Objetivos
